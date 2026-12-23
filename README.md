@@ -4,7 +4,6 @@
 **AI & Software Engineer | Residência em Inteligência Artificial @ Instituto ELDORADO / UnB**
 
 [![Portfolio](https://img.shields.io/badge/PORTFOLIO-samucabsb.github.io-050505?style=for-the-badge&labelColor=f59e0b&logoColor=050505)](https://samucabsb.github.io/)
-[![Guidelines](https://img.shields.io/badge/GUIDELINES-T0→T5-050505?style=for-the-badge&labelColor=f59e0b&logoColor=050505)](https://github.com/samucabsb/development_guidelines)
 [![LinkedIn](https://img.shields.io/badge/LINKEDIN-samuel--rodrigues--tech-050505?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/samuel-rodrigues-tech/)
 [![Email](https://img.shields.io/badge/EMAIL-samuca.9706%40gmail.com-050505?style=for-the-badge&logo=gmail&logoColor=white)](mailto:samuca.9706@gmail.com)
 
