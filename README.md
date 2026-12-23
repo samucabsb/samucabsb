@@ -1,9 +1,10 @@
 <div align="center">
 
 # SAMUEL RODRIGUES
-**AI & Software Developer | Residente em Inteligência Artificial @ Instituto ELDORADO / UnB**
+**AI & Software Engineer | Residência em Inteligência Artificial @ Instituto ELDORADO / UnB**
 
 [![Portfolio](https://img.shields.io/badge/PORTFOLIO-samucabsb.github.io-050505?style=for-the-badge&labelColor=f59e0b&logoColor=050505)](https://samucabsb.github.io/)
+[![Guidelines](https://img.shields.io/badge/GUIDELINES-T0→T5-050505?style=for-the-badge&labelColor=f59e0b&logoColor=050505)](https://github.com/samucabsb/development_guidelines)
 [![LinkedIn](https://img.shields.io/badge/LINKEDIN-samuel--rodrigues--tech-050505?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/samuel-rodrigues-tech/)
 [![Email](https://img.shields.io/badge/EMAIL-samuca.9706%40gmail.com-050505?style=for-the-badge&logo=gmail&logoColor=white)](mailto:samuca.9706@gmail.com)
 
@@ -13,7 +14,7 @@
 
 ### `// SYSTEM OVERVIEW`
 
-Desenvolvedor de Software e Engenheiro de IA com graduação em **Análise e Desenvolvimento de Sistemas** (**média 9,3/10**) e residente em Inteligência Artificial pelo **Instituto de Pesquisas ELDORADO** em parceria com a **Universidade de Brasília (UnB — Lab Livre Gama / PBIA / MCTI)**.
+Desenvolvedor de Software e Engenheiro de IA formado em **Análise e Desenvolvimento de Sistemas** (**média 9,3/10**) e residente em Inteligência Artificial pelo **Instituto de Pesquisas ELDORADO** em parceria com a **Universidade de Brasília (UnB — Lab Livre Gama / PBIA / MCTI)**.
 
 ```yaml
 location: "Brasília, DF (Presencial / Híbrido / Remoto)"
@@ -23,7 +24,7 @@ certifications:
   - "Oracle Cloud Infrastructure Agentic AI Foundations Associate (2026-2028)"
   - "English Level C1 — Master / Full Professional Proficiency (Cultura Inglesa)"
   - "Software Project Management (PMBOK) & Systems Analysis (IFRS)"
-core_focus: ["Semantic RAG", "ChromaDB", "FastAPI Microservices", "AI Agents & MCP", "Docker"]
+core_focus: ["Hybrid RAG", "Multi-Agent Systems", "LLMOps & Evals", "AppSec & Supply Chain", "Production Day 2"]
 ```
 
 ---
@@ -32,9 +33,12 @@ core_focus: ["Semantic RAG", "ChromaDB", "FastAPI Microservices", "AI Agents & M
 
 | ID | Projeto | Arquitetura & Stack | Métricas & Entregas |
 | :--- | :--- | :--- | :--- |
-| **`/01`** | **[SUSANNA-Healthcheck](https://github.com/Andre-Atlas/SUSANNA-HEALTHCHECK)** | `Python` `FastAPI` `ChromaDB` `RAG` `Docker` `MLflow` | Assistente para **383 UBSs** no SUS-DF, **237 testes automatizados**, curadoria de corpus, guardrails clínicos e zero PII (LGPD). |
-| **`/02`** | **[Spotify Mood Playlist](https://github.com/samucabsb/spotify-mood-playlist.git)** | `Python` `Scikit-Learn` `Flask` `Three.js` `YouTube API` `OAuth 2.0` | Motor de playlists por *mood* com **mixagem harmônica (Roda de Camelot)**, calibração acústica externa, sequenciamento TSP e interface 3D. |
-| **`/03`** | **[Interactive Portfolio](https://samucabsb.github.io/)** | `HTML5` `Canvas 2D` `GitHub Actions CI/CD` | Motor matemático de campo vetorial a **120–240 FPS** (`2 draw calls/frame`, `39KB` single-file). |
+| **`/01`** | **[Remedia](https://github.com/DESAFIO-2/development)** *(Desafio 2 · ex-SUS Cidadão)* | `Python` `LangGraph` `FastAPI` `Hybrid RAG` `PostgreSQL` `Airflow` `MLflow` `OTel` `Expo` | Engenheiro de IA em squad de 5. Arquitetura **Maestro fail-closed** (4 especialistas paralelos + Q-LLM em quarentena, zero retenção LGPD), **6+ fontes oficiais** (`1.708` medicamentos, sync `2×/dia`), **`1.234` testes**, **`103/103` adversariais** (`p95 74,5 ms`), **`Faithfulness 0,989`**, **`p95 1,19 s`** (Groq ZDR, `31×` vs. Ollama 14B) e **8 esteiras CI** (~120 MB RAM). [Arquitetura & projetor 3D](https://github.com/DESAFIO-2/architecture) |
+| **`/02`** | **[Inquilino Certo](https://github.com/samucabsb/inquilino-certo)** *(`v1.2.1` em produção)* | `Python` `FastAPI` `React 19` `TypeScript` `SQLite WAL` `Hybrid RAG` `OTel` `Fly.io` | Auditoria de contratos e cálculos locatícios (Lei 8.245/91) com **grafo multiagente paralelo**, **RAG híbrido BM25 + numpy + RRF** (`108` arts. Planalto SHA-256), classificador ML calibrado (`49,5 KB`, `0,09 ms`), **`125` testes (`94,91%`)**, rollback real (**MTTR `32,7 s`**) e `k6` `0%` erro. [App ao vivo](https://inquilino-certo.fly.dev) |
+| **`/03`** | **[Development Guidelines](https://github.com/samucabsb/development_guidelines)** | `SDD` `TDD` `AppSec` `FinOps` `MkDocs Material` `GitHub Actions` | Framework modular de diretrizes, prompts, skills e templates para engenharia com IA (**T0 → T5**, sem over-engineering), sustentado por auditoria de **36 projetos da residência** e **23 repositórios OSS**. [GitHub Pages](https://samucabsb.github.io/development_guidelines/) |
+| **`/04`** | **[SUSANNA-Healthcheck](https://github.com/Andre-Atlas/SUSANNA-HEALTHCHECK)** *(Desafio 1)* | `Python` `FastAPI` `RAG` `Guardrail Clínico` `Docker` `MLflow` | Assistente de saúde pública para **383 UBSs** no SUS-DF, **237 testes automatizados**, curadoria de corpus, guardrails clínicos e zero PII (LGPD). |
+
+> **Outros projetos:** [Spotify Mood Playlist](https://github.com/samucabsb/spotify-mood-playlist) *(CBL — mixagem harmônica Camelot, TSP e interface 3D)* · [Portfolio Interativo](https://samucabsb.github.io/) *(Canvas 2D a 120–240 FPS, `39 KB` single-file)*
 
 ---
 
@@ -43,14 +47,17 @@ core_focus: ["Semantic RAG", "ChromaDB", "FastAPI Microservices", "AI Agents & M
 ![Python](https://img.shields.io/badge/Python-050505?style=flat-square&logo=python&logoColor=f59e0b)
 ![FastAPI](https://img.shields.io/badge/FastAPI-050505?style=flat-square&logo=fastapi&logoColor=009688)
 ![TypeScript](https://img.shields.io/badge/TypeScript-050505?style=flat-square&logo=typescript&logoColor=3178C6)
-![Node.js](https://img.shields.io/badge/Node.js-050505?style=flat-square&logo=nodedotjs&logoColor=339933)
 ![React](https://img.shields.io/badge/React-050505?style=flat-square&logo=react&logoColor=61DAFB)
-![Docker](https://img.shields.io/badge/Docker-050505?style=flat-square&logo=docker&logoColor=2496ED)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-050505?style=flat-square&logo=postgresql&logoColor=4169E1)
-![Prisma](https://img.shields.io/badge/Prisma-050505?style=flat-square&logo=prisma&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite_WAL-050505?style=flat-square&logo=sqlite&logoColor=003B57)
+![Docker](https://img.shields.io/badge/Docker-050505?style=flat-square&logo=docker&logoColor=2496ED)
+![LangGraph](https://img.shields.io/badge/LangGraph_&_Agents-050505?style=flat-square&logo=chainlink&logoColor=f59e0b)
+![Hybrid RAG](https://img.shields.io/badge/Hybrid_RAG_&_Evals-050505?style=flat-square&logo=databricks&logoColor=f59e0b)
+![OpenTelemetry](https://img.shields.io/badge/OpenTelemetry-050505?style=flat-square&logo=opentelemetry&logoColor=white)
 ![MLflow](https://img.shields.io/badge/MLflow-050505?style=flat-square&logo=mlflow&logoColor=0194E2)
-![LangChain](https://img.shields.io/badge/LangChain_&_MCP-050505?style=flat-square&logo=chainlink&logoColor=f59e0b)
-![ChromaDB](https://img.shields.io/badge/ChromaDB_&_RAG-050505?style=flat-square&logo=databricks&logoColor=f59e0b)
+![Airflow](https://img.shields.io/badge/Airflow-050505?style=flat-square&logo=apacheairflow&logoColor=017CEE)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-050505?style=flat-square&logo=githubactions&logoColor=2088FF)
+![Fly.io](https://img.shields.io/badge/Fly.io-050505?style=flat-square&logo=flydotio&logoColor=white)
 ![Oracle Cloud](https://img.shields.io/badge/OCI_Agentic_AI-050505?style=flat-square&logo=oracle&logoColor=F80000)
 
 ---
